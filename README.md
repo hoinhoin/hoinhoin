@@ -18,11 +18,12 @@ Here are some ideas to get you started:
 
 ## 🪧 Activities
 
-- [2024.09 - 2025.07]: GDGoC CAU - Team member
+- [2024.09 - 2026.02]: GDGoC CAU - Team member
   
 ## 🏅 Awards
 - 2024 중앙대학교 공학교육혁신센터 캡스톤 디자인 경진대회(CDIC) 아이디어 평가회 우수상 : RFID를 활용한 오브젝트 리마인더
-- 2024 중앙대학교 LINC+ 캡스톤디자인 경진대회 기계형부문 장려상 : 메모랜트
+- 2024.12.23 중앙대학교 LINC+ 3.0 캡스톤디자인 경진대회 기계형부문 장려상 : 노인 식물 교감 IoT 화분
+- 2025.08.12 SW중심대학 디지털 경진대회 SW부문 후원기업상(그렙) : 노인 키오스크 이용 도우미 ai agent
 
 ## 🪛 Tech Stack
 
